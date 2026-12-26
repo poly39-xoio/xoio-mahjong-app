@@ -1,4 +1,7 @@
-# XOIO 麻將 · 免費試玩 App
+# MahJong 16 — 台灣 16 張麻將 App
+> App Store: https://apps.apple.com/app/id6811858851
+> (Web 版為免費試玩；App Store 版為一次買斷 US$0.99)
+
 
 以 **Capacitor** 打包的「免費試玩 台灣 16 張麻將」Android / iOS App。
 
